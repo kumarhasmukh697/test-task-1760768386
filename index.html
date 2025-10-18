@@ -1,0 +1,87 @@
+Sure! Below is a simple web application that displays "Hello World" on a webpage. The example includes HTML for structure, CSS for styling, and JavaScript for interaction. You can copy this code into a file and run it in your web browser.
+
+### Step 1: Create the HTML file
+
+Create a file named `index.html` and add the following code:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="greeting">Hello World</h1>
+        <button id="changeMessageButton">Change Message</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+### Step 2: Create the CSS file
+
+Create a file named `styles.css` and add the following CSS code to style the webpage:
+
+```css
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+```
+
+### Step 3: Create the JavaScript file
+
+Create a file named `script.js` and add the following JavaScript code to allow interaction:
+
+```javascript
+document.getElementById('changeMessageButton').addEventListener('click', function() {
+    const greetingElement = document.getElementById('greeting');
+    greetingElement.textContent = 'You clicked the button!';
+});
+```
+
+### Step 4: Run the app
+
+1. Ensure all three files (`index.html`, `styles.css`, and `script.js`) are in the same directory.
+2. Open `index.html` in a web browser.
+
+### Summary
+
+Now, when you load the webpage, you will see "Hello World" displayed. Clicking the "Change Message" button will update the message to "You clicked the button!" Enjoy your simple web app!
