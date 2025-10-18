@@ -1,6 +1,7 @@
-Sure! Below is a simple web application that displays "Hello, World!" using HTML, CSS, and JavaScript. You can create three separate files: `index.html`, `styles.css`, and `script.js`. Here's the code for each of them:
+Sure! Below is a simple web app that displays "Hello, World!" on a webpage using HTML, CSS, and JavaScript.
 
-### 1. index.html
+### HTML (index.html)
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -12,66 +13,86 @@ Sure! Below is a simple web application that displays "Hello, World!" using HTML
 </head>
 <body>
     <div class="container">
-        <h1 id="message">Hello, World!</h1>
-        <button id="changeMessageButton">Change Message</button>
+        <h1 id="greeting">Hello, World!</h1>
+        <button id="changeGreeting">Change Greeting</button>
     </div>
+    
     <script src="script.js"></script>
 </body>
 </html>
 ```
 
-### 2. styles.css
+### CSS (styles.css)
+
 ```css
+* {
+    box-sizing: border-box;
+}
+
 body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
     margin: 0;
-    background-color: #f0f0f0;
-    font-family: Arial, sans-serif;
 }
 
 .container {
     text-align: center;
+    background: white;
     padding: 20px;
-    border: 2px solid #3498db;
     border-radius: 10px;
-    background-color: #ffffff;
-    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 h1 {
-    color: #3498db;
+    color: #333;
 }
 
 button {
     padding: 10px 20px;
     font-size: 16px;
-    color: white;
-    background-color: #3498db;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    background-color: #007bff;
+    color: white;
 }
 
 button:hover {
-    background-color: #2980b9;
+    background-color: #0056b3;
 }
 ```
 
-### 3. script.js
+### JavaScript (script.js)
+
 ```javascript
-document.getElementById('changeMessageButton').addEventListener('click', function() {
-    document.getElementById('message').textContent = 'You clicked the button!';
+document.getElementById('changeGreeting').addEventListener('click', function() {
+    const greetings = [
+        'Hello, World!',
+        'Hi there!',
+        'Greetings, Earthling!',
+        'Salutations!',
+        'Howdy, Partner!'
+    ];
+    
+    const randomGreeting = greetings[Math.floor(Math.random() * greetings.length)];
+    document.getElementById('greeting').textContent = randomGreeting;
 });
 ```
 
-### How to Run the App
-1. **Create Files**: Create three separate files named `index.html`, `styles.css`, and `script.js` and copy the corresponding code into each file.
-   
-2. **Open in Browser**: Open the `index.html` file in a web browser (you can double-click the file or right-click and choose "Open with" and select your web browser).
+### Instructions
 
-3. **Interact**: You will see "Hello, World!" on the page with a button that says "Change Message." When you click the button, the message will change to "You clicked the button!"
+1. **Create a new folder** for your web app.
+2. **Create three files** within the folder: `index.html`, `styles.css`, and `script.js`.
+3. **Copy and paste** the respective code sections into the files.
+4. **Open `index.html` in your web browser** to see your Hello World web app in action.
 
-That's it! You now have a simple web app that displays "Hello, World!" and reacts to button clicks. Enjoy coding!
+### Functionality
+
+- The webpage will display "Hello, World!" when loaded.
+- There is a button that, when clicked, randomly changes the greeting to one of the predefined greetings. 
+
+You can further expand this app by adding more styles or functionality as you like!
